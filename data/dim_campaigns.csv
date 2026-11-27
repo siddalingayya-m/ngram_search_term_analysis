@@ -1,0 +1,18 @@
+campaign_id,campaign_name,platform,sub_channel,campaign_type,product,first_active_date,last_active_date,status_on_2026_10_31,adset_count,bid_strategy,target_cpa
+C01,Google_Brand_P1_C01,Google,Google Brand,Lead,P1,2024-11-01,2026-10-31,Active,3,Target impression share,
+C02,Google_Brand_P2_C02,Google,Google Brand,Lead,P2,2024-11-01,2026-10-31,Active,2,Target impression share,
+C03,Meta_Leadgen_P1_C03,Meta,Meta Leadgen,Lead,P1,2024-11-01,2026-02-28,Paused,4,Lowest cost,
+C04,Meta_Leadgen_P2_C04,Meta,Meta Leadgen,Lead,P2,2024-11-01,2025-10-31,Paused,4,Lowest cost,
+C05,Google_Generic_P1_C05,Google,Google Generic,Lead,P1,2025-02-05,2026-10-31,Active,4,Target CPA,1200
+C06,Google_Generic_P2_C06,Google,Google Generic,Lead,P2,2025-05-05,2026-10-31,Active,3,Target CPA,950
+C07,Meta_Sales_P1_C07,Meta,Meta Sales,Sales,P1,2025-05-08,2026-10-31,Active,3,Cost cap,1600
+C08,Bing_Brand_C08,Bing,Bing Brand,Lead,All,2025-08-07,2026-10-31,Active,3,Enhanced CPC,
+C09,Google_Competitor_C09,Google,Google Competitor,Lead,All,2025-08-02,2026-10-31,Active,2,Maximise conversions,
+C10,Meta_Leadgen_P1_C10,Meta,Meta Leadgen,Lead,P1,2025-08-07,2026-10-31,Active,2,Lowest cost,
+C11,Google_Generic_P1_C11,Google,Google Generic,Lead,P1,2025-10-03,2026-10-31,Active,2,Target CPA,1200
+C12,Meta_Sales_P2_C12,Meta,Meta Sales,Sales,P2,2025-10-04,2026-10-31,Active,4,Cost cap,1300
+C13,Meta_Awareness_C13,Meta,Meta Awareness,Awareness,All,2025-10-06,2026-08-31,Paused,2,Reach,
+C14,Google_YouTube_C14,Google,Google YouTube,Awareness,All,2025-12-05,2026-06-30,Paused,4,Target CPV,
+C15,Bing_Generic_C15,Bing,Bing Generic,Lead,All,2025-11-05,2026-10-31,Active,3,Target CPA,1300
+C16,Meta_Leadgen_P2_C16,Meta,Meta Leadgen,Lead,P2,2025-11-02,2026-10-31,Active,4,Lowest cost,
+C17,Meta_Leadgen_P1_C17,Meta,Meta Leadgen,Lead,P1,2026-03-04,2026-10-31,Active,2,Lowest cost,

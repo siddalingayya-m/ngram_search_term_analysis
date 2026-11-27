@@ -1,0 +1,10 @@
+level,campaign_id,adset_name,list_name,keyword,match_type,added_on,status,linked_campaigns
+account,,,Account negatives,wikipedia,Broad,2026-08-20,Enabled,
+shared_list,,,Job seekers,jobs,Phrase,2026-09-10,Enabled,C05 C06 C11
+shared_list,,,Job seekers,salary,Phrase,2026-09-10,Enabled,C05 C06 C11
+shared_list,,,Job seekers,career,Broad,2026-09-10,Enabled,C05 C06 C11
+campaign,C09,,,login,Phrase,2026-09-01,Enabled,
+campaign,C05,,,pdf,Phrase,2026-10-12,Enabled,
+ad_group,C01,C01_AS01_P1,,brand z careers,Exact,2026-08-15,Enabled,
+campaign,C11,,,price,Phrase,2026-09-05,Removed,
+campaign,C06,,,course,Broad,2026-10-01,Enabled,
