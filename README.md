@@ -4,7 +4,7 @@
 
 A Google Sheet plus a Google Ads Script. It splits every search term into single words, pairs and triples, adds up each one's spend, leads and qualified leads, and labels it **🚫 Cut it**, **🌱 Grow it** or **👀 Keep an eye**. Then it hands you a ready-to-upload list of negative keywords.
 
-> All numbers below come from made-up data for a made-up brand, "Brand Z", selling two products by lead form and call. No real company data is used anywhere.
+> All numbers below come from a sample dataset for a sample brand, "Brand Z", selling two products by lead form and call. No real company data is used anywhere.
 
 ## Try it
 1. **In your browser, no sign-in (10 seconds):** https://ngram-search-term-analysis.vercel.app
@@ -60,10 +60,11 @@ A **"Negatives as a CSV file"** menu item saves the list in a format Google Ads 
    - Each search term is counted once, so the savings column really adds up.
 
 ### Two ways to run it
-- **Google Sheets demo:** `apps-script/WordScan.gs` reads the bundled dummy data and builds all 7 tabs. Set-up steps: [docs/SETUP_DEMO_SHEET.md](docs/SETUP_DEMO_SHEET.md).
+- **Google Sheets demo:** `apps-script/WordScan.gs` reads the bundled sample data and builds all 7 tabs. Set-up steps: [docs/SETUP_DEMO_SHEET.md](docs/SETUP_DEMO_SHEET.md).
 - **Google Ads Script, for a real account:** `google-ads-script/word_scan_ads_script.js`.
   - It reads Search campaigns with GAQL and writes the same 7 tabs into your own sheet.
   - It **changes nothing** in the account.
+  - Validated with a simulated Google Ads account built from the sample dataset: it returns the same results as the Sheets version.
   - Fill `CONFIG` (sheet link, target CPL, and optionally the names of your "lead" and "qualified lead" conversion actions), then schedule it weekly.
 
 Both use the same core logic (`src/`), so the demo and the real script can't drift apart.
@@ -95,8 +96,8 @@ All 7 tabs the script builds, from one run on the demo data.
 ## Tests
 `ruby scripts/build.rb test` runs about 160 checks with macOS's built-in JavaScript engine, so nothing needs installing:
 - **The logic:** match types, word splitting, once-per-term counting, label rules at their exact limits, the negatives list, and settings.
-- **The sheet writer:** run against a fake Google Sheet.
-- **The Google Ads Script:** run against a fake account built from the dummy data. It must give the same answer as the demo.
+- **The sheet writer:** run against a simulated Google Sheet.
+- **The Google Ads Script:** run against a simulated Google Ads account built from the sample dataset. It must give the same answer as the Sheets version.
 
 ## Project layout
 ```
@@ -104,12 +105,12 @@ src/                 settings, core logic, tab layouts (shared)
 apps-script/         Google Sheets runner → WordScan.gs (paste-ready)
 google-ads-script/   Google Ads runner → word_scan_ads_script.js (paste-ready)
 preview/             browser preview of the sheet
-data/                made-up dummy data (Brand Z, Aug–Oct 2026)
+data/                sample dataset (Brand Z, Aug–Oct 2026)
 tests/               all checks
 scripts/build.rb     builds the paste-ready files and runs the tests
 ```
 
 ## Built with Claude
-I'm a performance marketer, not a developer. I built the original version of this tool at work to stop budget leaking into junk searches. This is a fresh rebuild with made-up data so it can be shared.
+I'm a performance marketer, not a developer. I built the original version of this tool at work to stop budget leaking into junk searches. This is a fresh rebuild on a sample dataset so it can be shared publicly.
 
 I designed what it should do and judge: the labels, the lead-quality angle and the negatives rules. I built it with Claude, testing each step against the data.
