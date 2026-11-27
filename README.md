@@ -7,7 +7,7 @@ A Google Sheet plus a Google Ads Script. It splits every search term into single
 > All numbers below come from made-up data for a made-up brand, "Brand Z", selling two products by lead form and call. No real company data is used anywhere.
 
 ## Try it
-1. **In your browser, no sign-in (10 seconds):** ADD_VERCEL_LINK
+1. **In your browser, no sign-in (10 seconds):** https://ngram-search-term-analysis.vercel.app
    Click the tabs, switch the window between 7 / 14 / 30 / 90 days, and download the negatives CSV.
 2. **See the real Google Sheet:** https://docs.google.com/spreadsheets/d/1hEC8CpxjuLZ1tZGJYXXFoKSJwqT7WbOmm7WZvm2A5GU/edit?usp=sharing
    Every tab is already built. Just look around.
